@@ -135,11 +135,11 @@ http_archive(
     urls = ["https://github.com/google/googletest/archive/refs/tags/v1.14.0.tar.gz"],
 )
 
-TFMD_COMMIT = "da17f4557749ae122284c5be3e43a2f211d3e6e2"  # 1.21.0
+TFMD_COMMIT = "01c4b46f72cb0f5754ec1639b77b41efee6f35fb"  # 1.22.0
 
 http_archive(
     name = "com_github_tensorflow_metadata",
-    sha256 = "ea10e1291dc8acbff804461845c983823ef6ee25e16bc0199c4596d08de430e9",
+    sha256 = "2b31a22849be308228d0d406850d1faef691790baf1dd29fb9da1548d6c3551e",
     strip_prefix = "metadata-%s" % TFMD_COMMIT,
     urls = ["https://github.com/tensorflow/metadata/archive/%s.zip" % TFMD_COMMIT],
 )

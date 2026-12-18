@@ -230,7 +230,7 @@ setup(
         "tensorflow-metadata"
         + select_constraint(
             default="@git+https://github.com/tensorflow/metadata@master",
-            nightly=">=1.22.0.dev",
+            nightly=">=1.23.0.dev",
             git_master="@git+https://github.com/tensorflow/metadata@master",
         ),
         "tensorflow-serving-api"
