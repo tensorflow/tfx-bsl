@@ -146,7 +146,7 @@ http_archive(
 
 # TODO(b/177694034): Follow the new format for tensorflow import after TF 2.5.
 #here
-TENSORFLOW_VERSION = "2.21.0"
+TENSORFLOW_VERSION = "2.22.0"
 
 http_archive(
     name = "org_tensorflow_no_deps",
@@ -166,21 +166,21 @@ http_archive(
         "echo '    deps = [\":example_proto_genproto\"],' >> tensorflow/core/example/BUILD",
         "echo ')' >> tensorflow/core/example/BUILD",
     ],
-    sha256 = "ef3568bb4865d6c1b2564fb5689c19b6b9a5311572cd1f2ff9198636a8520921",
+    sha256 = "9e46fa040ad7f960555679515b189ba2b342fd4c96517c952eee490b0eb52a91",
     strip_prefix = "tensorflow-%s" % TENSORFLOW_VERSION,
     urls = [
         "https://github.com/tensorflow/tensorflow/archive/v%s.tar.gz" % TENSORFLOW_VERSION,
     ],
 )
 
-PYBIND11_COMMIT = "8a099e44b3d5f85b20f05828d919d2332a8de841"  # 2.11.1
+PYBIND11_VERSION = "2.13.6"
 
 http_archive(
     name = "pybind11",
     build_file = "//third_party:pybind11.BUILD",
-    sha256 = "8f4b7f28d214e36301435c055076c36186388dc9617117802cba8a059347cb00",
-    strip_prefix = "pybind11-%s" % PYBIND11_COMMIT,
-    urls = ["https://github.com/pybind/pybind11/archive/%s.zip" % PYBIND11_COMMIT],
+    sha256 = "e08cb87f4773da97fa7b5f035de8763abc656d87d5773e62f6da0587d1f0ec20",
+    strip_prefix = "pybind11-%s" % PYBIND11_VERSION,
+    urls = ["https://github.com/pybind/pybind11/archive/v%s.tar.gz" % PYBIND11_VERSION],
 )
 
 load("//third_party:python_configure.bzl", "local_python_configure")

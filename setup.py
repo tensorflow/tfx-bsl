@@ -205,6 +205,7 @@ setup(
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "Programming Language :: Python :: 3 :: Only",
         "Topic :: Scientific/Engineering",
         "Topic :: Scientific/Engineering :: Artificial Intelligence",
@@ -217,26 +218,26 @@ setup(
     # Make sure to sync the versions of common dependencies (absl-py, numpy,
     # and protobuf) with TF.
     install_requires=[
-        "absl-py>=0.9,<2.0.0",
+        "absl-py>=0.9,<3.0.0",
         "apache-beam[gcp]>=2.53,<3",
         "dill",
         "google-api-python-client>=1.7.11,<2",
         "numpy",
         "pandas>=2.0",
-        "protobuf>=6.0.0,<7.0.0",
+        "protobuf>=6.31.1,<8.0.0",
         "pyarrow>14",
-        "tensorflow>=2.21,<2.22",
+        "tensorflow>=2.22,<2.23",
         "tensorflow-metadata"
         + select_constraint(
             default="@git+https://github.com/tensorflow/metadata@master",
-            nightly=">=1.21.0.dev",
+            nightly=">=1.22.0.dev",
             git_master="@git+https://github.com/tensorflow/metadata@master",
         ),
         "tensorflow-serving-api"
         + select_constraint(
-            default=">=2.19,<2.20",
-            nightly=">=2.19,<2.20",
-            git_master=">=2.19,<2.20",
+            default=">=2.22,<2.23",
+            nightly=">=2.22,<2.23",
+            git_master=">=2.22,<2.23",
         ),
     ],
     extras_require={
