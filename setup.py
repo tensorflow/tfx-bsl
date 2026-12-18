@@ -229,7 +229,7 @@ setup(
         "tensorflow>=2.22,<2.23",
         "tensorflow-metadata"
         + select_constraint(
-            default="@git+https://github.com/tensorflow/metadata@master",
+            default=">=1.22.0,<1.23.0",
             nightly=">=1.22.0.dev",
             git_master="@git+https://github.com/tensorflow/metadata@master",
         ),

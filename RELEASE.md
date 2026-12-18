@@ -1,4 +1,4 @@
-# Current Version (not yet released; still in development)
+# Version 1.22.0
 
 ## Major Features and Improvements
 
@@ -7,6 +7,7 @@
 ## Bug Fixes and Other Changes
 
 *   Depends on `tensorflow>=2.22,<2.23`.
+*   Depends on `tensorflow-metadata>=1.22.0,<1.23.0`.
 *   Depends on `tensorflow-serving-api>=2.22,<2.23`.
 *   Depends on `protobuf>=6.31.1,<8.0.0`.
 *   Depends on `absl-py>=0.9,<3.0.0`.
